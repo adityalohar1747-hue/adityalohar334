@@ -1,2 +1,4 @@
 # adityalohar334
-my frist repository
+myself Aditya Lohar.
+I am a CS student in GPT Athani
+Now iam in 5th sem
